@@ -11,6 +11,18 @@ public class Order {
     }
 
     public void pagar(){
+        state.pagar();
+    }
 
+    public void enviar(){
+        state.enviar();
+    }
+
+    public void entregar(){
+        state.entregar();
+    }
+
+    public void cancelar(){
+        state.cancelar();
     }
 }
